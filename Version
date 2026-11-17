@@ -1,0 +1,54 @@
+# bmc-soc-prebuilts release history
+#
+# Every release of every SoC in this repository is recorded here. Each SoC has
+# its own section, and the releases in a section are listed newest first. Each
+# release has a git tag of the same name and release packages on
+# https://github.com/starfive-tech/bmc-soc-prebuilts/releases
+#
+# Record format:
+#
+#   ==================================================
+#   <soc>-v<X.Y.Z>[-rc<N>] | <YYYY-MM-DD> | <Release Owner>
+#   ==================================================
+#   Changes:
+#     * CR_<id>: <path>: <description>
+#   Sources:
+#     <path>   <component> @ <commit>
+#
+# Rules:
+#   - The first field of the title line is the git tag of the release. They
+#     are compared ignoring case, so the tag JHB100-v1.14.0-RC1 uses the title
+#     line of jhb100-v1.14.0-rc1. The packaging script refuses to package a
+#     tag without a matching title line, see script/Readme.md.
+#   - <X.Y.Z> is the version of the StarFive BMC software release that the
+#     binaries belong to. Release candidates add -rc<N>.
+#   - CR_<id> is the StarFive internal change request ID. Quote it when
+#     reporting an issue against a release. A change without a CR is written
+#     as "* <path>: <description>".
+#   - <path> is relative to the SoC directory, for example fw_bin/dualflash/.
+#   - <component> is the public name of the component the binaries were built
+#     from, and <commit> is the short hash of its source commit. Internal
+#     repository names and URLs are not recorded.
+#   - SHA-256 checksums are not recorded here. The packaging script writes
+#     them into each release package (SHA256SUMS).
+#   - Lines starting with '#' are comments. Records are separated by one blank
+#     line. For the first release of a SoC, replace "(no release yet)" with
+#     the record.
+#
+# Example:
+#
+#   ==================================================
+#   jhb100-v1.14.0 | <YYYY-MM-DD> | <Release Owner>
+#   ==================================================
+#   Changes:
+#     * CR_xxxxx: fw_bin/dualflash: <description>
+
+############################### JHB100 ###############################
+==================================================
+jhb100-v1.14.0-rc1 | 2026-11-17 | Andy Hu
+==================================================
+Changes:
+  * fw_bin/dualflash: first time add fw0, fw1 and provision images
+
+############################### JHB300 ###############################
+(no release yet)

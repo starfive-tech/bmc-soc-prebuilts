@@ -1,0 +1,43 @@
+StarFive Binary Redistribution License
+
+Copyright (c) 2026 StarFive Technology Co., Ltd.
+All rights reserved.
+
+This license applies to all files in this repository (the "Software"). If a
+sub-directory contains a LICENSE* or NOTICE* file, the terms stated in that
+file take precedence over this license for the files it covers.
+
+Redistribution and use of the Software in binary form, without
+modification, are permitted provided that the following conditions are met:
+
+1. Redistributions must reproduce the above copyright notice, this list of
+   conditions and the following disclaimer in the documentation and/or other
+   materials provided with the distribution.
+
+2. The Software may only be used with system-on-chip products of StarFive
+   Technology Co., Ltd. ("StarFive SoCs"), or as part of products that
+   incorporate StarFive SoCs.
+
+3. Reverse engineering, decompilation, or disassembly of the Software is not
+   permitted, except to the extent that applicable law expressly permits
+   such activity notwithstanding this limitation.
+
+4. Neither the name of StarFive Technology Co., Ltd. nor the names of its
+   contributors may be used to endorse or promote products derived from or
+   incorporating the Software without specific prior written permission.
+
+No license, express or implied, by estoppel or otherwise, to any other
+intellectual property rights is granted by this license, except as expressly
+set forth above.
+
+THE SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDER "AS IS" AND ANY EXPRESS OR
+IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT ARE
+DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE
+FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
+SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT
+LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT
+OF THE USE OF THE SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH
+DAMAGE.

@@ -1,0 +1,16 @@
+# Text files are stored and checked out with LF line endings.
+* text=auto eol=lf
+
+# Prebuilt binaries are stored byte-exact: no diff, no merge, no EOL
+# conversion. Every file under a SoC directory is treated as binary.
+*.bin binary
+/jhb*/** binary
+
+# Documentation and license notices inside SoC directories stay text.
+/jhb*/**/*.md     text eol=lf diff merge
+/jhb*/**/LICENSE* text eol=lf diff merge
+/jhb*/**/NOTICE*  text eol=lf diff merge
+
+# Placeholders are left out of git archive output (release packages
+# and GitHub source archives).
+.gitkeep export-ignore

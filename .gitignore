@@ -1,0 +1,13 @@
+# Release packaging output, see script/Readme.md. Patterns are anchored to
+# the repository root so that archives shipped as prebuilts are never ignored.
+/out/
+/*.tar.gz
+/*.sha256
+/SHA256SUMS
+
+# Editor and OS leftovers
+*~
+*.swp
+.DS_Store
+.vscode/
+.idea/
