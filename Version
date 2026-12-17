@@ -45,6 +45,16 @@
 
 ############################### JHB100 ###############################
 ==================================================
+jhb100-v1.15.0 | 2026-12-17 | Andy Hu
+==================================================
+Changes:
+  * fw_bin/dualflash: fw fix below issues:
+    - CR_23743/23775: RPMI msg investigation and fix bootinfo compatibility across firmware versions
+    - CR_23848: add DDR_ECC for enabling ddr ecc function
+    - CR_23916: enable pmp to protect sm4 dma region, modify trap handler to avoid scp hang
+    - CR_23705: Preserve the kernel boot count when a kernel panic occurs
+
+==================================================
 jhb100-v1.14.0-rc1 | 2026-11-17 | Andy Hu
 ==================================================
 Changes:
